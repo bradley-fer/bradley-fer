@@ -1,0 +1,33 @@
+name: Departure board
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/board.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: board
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check the site and draw the board
+        run: node scripts/board.mjs
+      - name: Publish it
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/board-en.svg assets/board-es.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update departure board"
+          git pull --rebase
+          git push

@@ -7,6 +7,10 @@ El tren amarillo es un commit. Sale de Git, se compila y se prueba, recoge su co
 
 Soy ingeniero DevOps y arquitecto de software en Quito, Ecuador. Paso la mayor parte del tiempo en Linux, Docker y Java, y también me muevo por el resto del mapa.
 
+<img src="assets/board-es.svg" width="100%" alt="Tablero LED de salidas con el estado de mi portafolio: tiempos de respuesta, certificado TLS y último despliegue.">
+
+Son lecturas reales de mi portafolio. [Un pipeline](https://github.com/bradley-fer/bradley-fer/actions/workflows/board.yml) revisa el sitio cada seis horas, dibuja el tablero con [un script sin dependencias](scripts/board.mjs) y lo publica aquí.
+
 **[Portafolio](https://bradley-corro.vercel.app)** · [CV](https://bradley-corro.vercel.app/Bradley-Corro-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/bradley-fernando-corro-mu%C3%B1oz-635539135) · [Correo](mailto:jhonfecrho@gmail.com) · [English](README.md)
 
 <details>

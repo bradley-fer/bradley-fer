@@ -7,6 +7,10 @@ The yellow train is a commit. It leaves Git, gets built and tested, picks up its
 
 I'm a DevOps engineer and software architect in Quito, Ecuador. Linux, Docker and Java are where I spend most of my time, and I work across the rest of the map too.
 
+<img src="assets/board-en.svg" width="100%" alt="LED departure board with the live status of my portfolio: response times, TLS certificate and last deployment.">
+
+These are real readings from my portfolio. [A pipeline](https://github.com/bradley-fer/bradley-fer/actions/workflows/board.yml) checks the site every six hours, draws the board with [a script that has no dependencies](scripts/board.mjs) and publishes it here.
+
 **[Portfolio](https://bradley-corro.vercel.app/en)** · [CV](https://bradley-corro.vercel.app/Bradley-Corro-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/bradley-fernando-corro-mu%C3%B1oz-635539135) · [Email](mailto:jhonfecrho@gmail.com) · [Español](README.es.md)
 
 <details>
